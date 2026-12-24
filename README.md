@@ -4,6 +4,12 @@ A Power BI dashboard project (in progress) on sales, profit and delivery perform
 
 The data is synthetic (5,000 orders, generated for practice) and does not belong to any real company.
 
+## Preview
+Charts below are made in Python from the same data. They are not Power BI screenshots.
+
+![Sales Overview](Dashboard%20Overview.png)
+![Delivery Operations](Delivery%20Operations.png)
+
 ## Questions it answers
 - Which categories bring in revenue, and which ones actually make margin?
 - At what hours does delivery slow down?
@@ -11,7 +17,7 @@ The data is synthetic (5,000 orders, generated for practice) and does not belong
 - How do cancellations affect the business?
 
 ## Tools
-Power BI, DAX, data visualisation
+Python (preview charts), Power BI and DAX (dashboard in progress)
 
 ## Files
 - `orders.csv`: dataset
