@@ -10,6 +10,7 @@ Charts below are made in Python from the same data. They are not Power BI screen
 ![Sales Overview](Dashboard%20Overview.png)
 ![Category Analysis](Category%20Analysis.png)
 ![Delivery Operations](Delivery%20Operations.png)
+![City Performance](City%20Performance.png)
 
 ## Questions it answers
 - Which categories bring in revenue, and which ones actually make margin?
