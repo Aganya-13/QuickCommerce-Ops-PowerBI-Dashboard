@@ -8,6 +8,7 @@ The data is synthetic (5,000 orders, generated for practice) and does not belong
 Charts below are made in Python from the same data. They are not Power BI screenshots.
 
 ![Sales Overview](Dashboard%20Overview.png)
+![Category Analysis](Category%20Analysis.png)
 ![Delivery Operations](Delivery%20Operations.png)
 
 ## Questions it answers
@@ -15,6 +16,14 @@ Charts below are made in Python from the same data. They are not Power BI screen
 - At what hours does delivery slow down?
 - Which cities miss the 15-minute promise most often?
 - How do cancellations affect the business?
+
+## What the data shows
+- Dairy & Bread sells steadily but loses money at the gross profit level.
+- Personal Care has the highest margin.
+- Delivery slows during the 6 pm to 9 pm peak.
+- Mumbai delivers only 51% of orders within 15 minutes, against 65% to 68% elsewhere.
+
+These patterns come from how the practice data was generated.
 
 ## Tools
 Python (preview charts), Power BI and DAX (dashboard in progress)
